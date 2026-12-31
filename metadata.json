@@ -1,0 +1,6 @@
+{
+  "name": "CREATOR AI",
+  "description": "Your Entire YouTube Business, Powered by AI — an all-in-one SaaS operating system with Creator Master orchestration, specialized AI agents, autonomous workflows, content planning, and channel analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
